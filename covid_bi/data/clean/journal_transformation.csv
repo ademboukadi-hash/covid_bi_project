@@ -1,0 +1,22 @@
+etape,regle,lignes_concernees,besoin
+country,strip + mapping validé,1640,"B07-B09, jointure"
+agregats,flag World/continents,0,B07-B08
+date,to_datetime coerce (NaT non imputées),0,B01
+date,date future,0,B01
+negatifs,daily_new_cases<0,20,B15
+negatifs,daily_new_deaths<0,9,B15
+cumul,cumulative_total_cases décroissant,20,"B01, B04"
+cumul,cumulative_total_deaths décroissant,9,"B01, B04"
+doublons,"doublon sur ('country', 'date'), garde la dernière",0,"B01, B02"
+domaine,décès > cas (daily),13,B04
+kpi,moyenne mobile 7 jours,184787,B03
+country,strip + mapping validé,2,"B07-B09, jointure"
+agregats,flag World/continents,0,B07-B08
+doublons,"doublon sur ('country',), garde la dernière",0,"B01, B02"
+domaine,flag_pop_invalid,0,B04-B13
+domaine,flag_deaths_gt_cases,0,B04-B13
+domaine,flag_recovered_gt_cases,0,B04-B13
+domaine,flag_tests_lt_cases,3,B04-B13
+kpi,KPI summary (division sûre),226,B04-B12
+quarantaine,lignes rejetées,0,toutes
+quarantaine,lignes rejetées,0,toutes
